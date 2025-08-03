@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Керамогранит Алматы | Ansar Construction | Заказ через Telegram</title>
+    <meta name="description" content="Керамогранит в Алматы от Ansar Construction. 20 лет опыта. Заказ через Telegram за 2 минуты. Размеры 60×60, 120×60, 30×60 см. Честные цены без накруток. Шоу-рум на Райымбека 237а.">
+    <meta name="keywords" content="керамогранит алматы, плитка алматы купить, керамогранит цена, ansar construction, телеграм заказ, строительные материалы алматы, керамогранит купить">
+    
+    <!-- Open Graph для соцсетей -->
+    <meta property="og:title" content="Керамогранит Алматы | Ansar Construction">
+    <meta property="og:description" content="20 лет опыта, честные цены, заказ за 2 минуты через Telegram">
+    <meta property="og:type" content="website">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+            line-height: 1.6; 
+            color: #333; 
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        .hero { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            color: white; 
+            padding: 100px 0; 
+            text-align: center; 
+        }
+        .hero h1 { 
+            font-size: 3.5rem; 
+            margin-bottom: 20px; 
+            font-weight: 700;
+        }
+        .hero p { 
+            font-size: 1.3rem; 
+            margin-bottom: 40px; 
+            opacity: 0.9;
+        }
+        
+        .telegram-btn { 
+            display: inline-block; 
+            background: #0088cc; 
+            color: white; 
+            padding: 20px 40px; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-size: 1.3rem; 
+            margin: 10px;
+            transition: all 0.3s;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(0,136,204,0.3);
+        }
+        .telegram-btn:hover { 
+            background: #006699; 
+            transform: translateY(-3px); 
+            box-shadow: 0 6px 20px rgba(0,136,204,0.4);
+        }
+        
+        .features { padding: 80px 0; background: #f8f9fa; }
+        .features h2 { text-align: center; font-size: 2.5rem; margin-bottom: 50px; }
+        .features-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 40px; 
+            margin-top: 40px; 
+        }
+        .feature { 
+            background: white;
+            text-align: center; 
+            padding: 40px 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .feature:hover { transform: translateY(-5px); }
+        .feature h3 { font-size: 1.5rem; margin-bottom: 15px; color: #667eea; }
+        
+        .sizes { padding: 80px 0; }
+        .sizes h2 { text-align: center; font-size: 2.5rem; margin-bottom: 50px; }
+        .sizes-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+            gap: 30px; 
+            margin-top: 40px; 
+        }
+        .size-card { 
+            background: white; 
+            padding: 40px 30px; 
+            border-radius: 15px; 
+            text-align: center; 
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+            border: 3px solid #f0f0f0;
+            transition: all 0.3s;
+        }
+        .size-card:hover { 
+            border-color: #667eea; 
+            transform: translateY(-5px);
+        }
+        .size-card h3 { font-size: 1.4rem; margin-bottom: 15px; }
+        
+        .about { padding: 80px 0; background: #f8f9fa; }
+        .about h2 { text-align: center; font-size: 2.5rem; margin-bottom: 50px; }
+        
+        .contact { 
+            padding: 80px 0; 
+            background: #333; 
+            color: white; 
+            text-align: center; 
+        }
+        .contact h2 { font-size: 2.5rem; margin-bottom: 30px; }
+        .contact p { font-size: 1.2rem; margin: 10px 0; }
+        
+        .telegram-highlight { 
+            background: linear-gradient(45deg, #0088cc, #00a8e6); 
+            color: white; 
+            padding: 60px 0; 
+            text-align: center; 
+        }
+        .telegram-highlight h2 { font-size: 2.5rem; margin-bottom: 30px; }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero p { font-size: 1.1rem; }
+            .telegram-btn { 
+                padding: 15px 30px; 
+                font-size: 1.1rem; 
+                margin: 10px 5px; 
+            }
+            .features h2, .sizes h2, .about h2 { font-size: 2rem; }
+            .container { padding: 0 15px; }
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- HERO СЕКЦИЯ -->
+    <section class="hero">
+        <div class="container">
+            <h1>🏗️ Керамогранит в Алматы</h1>
+            <p>20 лет опыта | Честные цены | Заказ через Telegram за 2 минуты</p>
+            <a href="https://t.me/ansar_construction_bot" class="telegram-btn">📱 Заказать через Telegram</a>
+        </div>
+    </section>
+
+    <!-- TELEGRAM ПРЕИМУЩЕСТВА -->
+    <section class="telegram-highlight">
+        <div class="container">
+            <h2>⚡ Почему заказ через Telegram удобно?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px;">Современный способ заказа без звонков и долгих форм</p>
+            <a href="https://t.me/ansar_construction_bot" class="telegram-btn">🚀 Попробовать прямо сейчас</a>
+        </div>
+    </section>
+
+    <!-- ПРЕИМУЩЕСТВА -->
+    <section class="features">
+        <div class="container">
+            <h2>🔥 Преимущества Ansar Construction</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <h3>🚀 Быстро</h3>
+                    <p>Заявка за 2 минуты в любое время суток. Никаких очередей и ожиданий.</p>
+                </div>
+                <div class="feature">
+                    <h3>💬 Удобно</h3>
+                    <p>Прямая связь с менеджером в мессенджере. Все вопросы в одном чате.</p>
+                </div>
+                <div class="feature">
+                    <h3>📱 Современно</h3>
+                    <p>Никаких звонков и долгих форм. Просто текст в Telegram.</p>
+                </div>
+                <div class="feature">
+                    <h3>💰 Честные цены</h3>
+                    <p>Прозрачное ценообразование без скрытых доплат и накруток.</p>
+                </div>
+                <div class="feature">
+                    <h3>🏗️ 20 лет опыта</h3>
+                    <p>Знаем все нюансы керамогранита. Поможем с выбором размера и количества.</p>
+                </div>
+                <div class="feature">
+                    <h3>📍 Шоу-рум</h3>
+                    <p>Посмотрите образцы вживую на Райымбека, 237а</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- РАЗМЕРЫ -->
+    <section class="sizes">
+        <div class="container">
+            <h2>📐 Размеры керамогранита в наличии</h2>
+            <div class="sizes-grid">
+                <div class="size-card">
+                    <h3>⭐ 60×60 см</h3>
+                    <p><strong>Классический формат</strong></p>
+                    <p>Подходит для любых помещений. Универсальный размер для квартир и офисов.</p>
+                </div>
+                <div class="size-card">
+                    <h3>🔥 120×60 см</h3>
+                    <p><strong>Современный тренд</strong></p>
+                    <p>Визуально увеличивает пространство. Идеально для больших помещений.</p>
+                </div>
+                <div class="size-card">
+                    <h3>💎 30×60 см</h3>
+                    <p><strong>Компактный размер</strong></p>
+                    <p>Идеально для небольших площадей, ванных комнат и акцентов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA СЕКЦИЯ -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>📱 Готовы заказать керамогранит?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px;">Оставьте заявку в Telegram боте за 2 минуты</p>
+            <a href="https://t.me/ansar_construction_bot" class="telegram-btn">📝 Оставить заявку</a>
+        </div>
+    </section>
+
+    <!-- О КОМПАНИИ -->
+    <section class="about">
+        <div class="container">
+            <h2>🏗️ Ansar Construction - 20 лет надёжности</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <h3>📍 Шоу-рум</h3>
+                    <p><strong>Райымбека пр., 237а</strong><br>Посмотрите образцы вживую перед заказом</p>
+                </div>
+                <div class="feature">
+                    <h3>⏰ Режим работы</h3>
+                    <p><strong>10:00 - 17:00</strong><br>Telegram бот работает 24/7</p>
+                </div>
+                <div class="feature">
+                    <h3>💎 Качество</h3>
+                    <p><strong>20 лет на рынке</strong><br>Проверенное временем качество</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="contact">
+        <div class="container">
+            <h2>📞 Контакты</h2>
+            <p><strong>WhatsApp:</strong> +7 701 557 23 01</p>
+            <p><strong>Instagram:</strong> @ansarholding</p>
+            <p><strong>Адрес:</strong> Райымбека пр., 237а | ул. Бокейханова, 49</p>
+            <br>
+            <a href="https://t.me/ansar_construction_bot" class="telegram-btn">💬 Написать в Telegram</a>
+        </div>
+    </section>
+
+    <!-- SEO ТЕКСТ -->
+    <section style="padding: 60px 0; background: #f8f9fa;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 30px;">Керамогранит в Алматы от Ansar Construction</h2>
+            <div style="max-width: 800px; margin: 0 auto; font-size: 1.1rem; line-height: 1.8;">
+                <p style="margin-bottom: 20px;">Компания Ansar Construction предлагает качественный <strong>керамогранит в Алматы</strong> уже 20 лет. Мы специализируемся на продаже керамогранита размеров 60×60 см, 120×60 см и 30×60 см. Теперь вы можете <strong>купить керамогранит</strong> через удобный Telegram бот всего за 2 минуты.</p>
+                
+                <p style="margin-bottom: 20px;">Преимущества заказа керамогранита через наш Telegram бот: быстрое оформление заявки, консультация по размерам и ценам, прямая связь с менеджером. Наш шоу-рум находится по адресу <strong>Райымбека проспект, 237а</strong>, где вы можете посмотреть образцы керамогранита.</p>
+                
+                <p>Ansar Construction - надёжный поставщик <strong>строительных материалов в Алматы</strong>. Честные цены на керамогранит, качественная консультация и современный сервис через Telegram делают нас лидерами рынка.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
