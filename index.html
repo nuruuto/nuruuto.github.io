@@ -1,274 +1,715 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" id="html-lang">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Керамогранит Алматы | Ansar Construction | Заказ через Telegram</title>
-    <meta name="description" content="Керамогранит в Алматы от Ansar Construction. 20 лет опыта. Заказ через Telegram за 2 минуты. Размеры 60×60, 120×60, 30×60 см. Честные цены без накруток. Шоу-рум на Райымбека 237а.">
-    <meta name="keywords" content="керамогранит алматы, плитка алматы купить, керамогранит цена, ansar construction, телеграм заказ, строительные материалы алматы, керамогранит купить">
-    
-    <!-- Open Graph для соцсетей -->
-    <meta property="og:title" content="Керамогранит Алматы | Ansar Construction">
-    <meta property="og:description" content="20 лет опыта, честные цены, заказ за 2 минуты через Telegram">
-    <meta property="og:type" content="website">
+    <title id="page-title">Керамогранит Алматы | Первые в Казахстане | Ansar Construction</title>
+    <meta name="description" id="page-description" content="Ansar Construction - первые продавцы керамогранита в Казахстане. 20+ лет опыта. Заказ через Telegram за 2 минуты. Размеры 60×60, 120×60, 30×60 см.">
+    <meta name="keywords" content="керамогранит алматы, керамогранит қазақстан, ansar construction, плитка алматы, керамогранит сатып алу">
     
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
+        
         body { 
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
             line-height: 1.6; 
             color: #333; 
+            background: #fff;
         }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
         
+        .container { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding: 0 20px; 
+        }
+        
+        /* ЯЗЫКОВОЙ ПЕРЕКЛЮЧАТЕЛЬ */
+        .language-switcher {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .lang-btn {
+            background: transparent;
+            border: none;
+            padding: 8px 15px;
+            margin: 0 2px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .lang-btn.active {
+            background: #667eea;
+            color: white;
+        }
+        
+        .lang-btn:hover {
+            background: #f0f0f0;
+        }
+        
+        .lang-btn.active:hover {
+            background: #5a6fd8;
+        }
+        
+        /* HERO СЕКЦИЯ */
         .hero { 
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
             color: white; 
-            padding: 100px 0; 
+            padding: 120px 0 80px; 
             text-align: center; 
-        }
-        .hero h1 { 
-            font-size: 3.5rem; 
-            margin-bottom: 20px; 
-            font-weight: 700;
-        }
-        .hero p { 
-            font-size: 1.3rem; 
-            margin-bottom: 40px; 
-            opacity: 0.9;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
         }
         
+        .hero h1 { 
+            font-size: 3.2rem; 
+            margin-bottom: 25px; 
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        
+        .hero .subtitle { 
+            font-size: 1.4rem; 
+            margin-bottom: 20px; 
+            opacity: 0.9;
+            font-weight: 500;
+        }
+        
+        .hero .description { 
+            font-size: 1.1rem; 
+            margin-bottom: 40px; 
+            opacity: 0.8;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* КНОПКИ */
         .telegram-btn { 
             display: inline-block; 
             background: #0088cc; 
             color: white; 
-            padding: 20px 40px; 
+            padding: 18px 35px; 
             text-decoration: none; 
             border-radius: 50px; 
-            font-size: 1.3rem; 
+            font-size: 1.2rem; 
             margin: 10px;
             transition: all 0.3s;
             font-weight: 600;
-            box-shadow: 0 4px 15px rgba(0,136,204,0.3);
+            box-shadow: 0 4px 20px rgba(0,136,204,0.3);
+            border: none;
+            cursor: pointer;
         }
+        
         .telegram-btn:hover { 
             background: #006699; 
             transform: translateY(-3px); 
-            box-shadow: 0 6px 20px rgba(0,136,204,0.4);
+            box-shadow: 0 6px 25px rgba(0,136,204,0.4);
         }
         
-        .features { padding: 80px 0; background: #f8f9fa; }
-        .features h2 { text-align: center; font-size: 2.5rem; margin-bottom: 50px; }
+        .telegram-btn.secondary {
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+        }
+        
+        .telegram-btn.secondary:hover {
+            background: white;
+            color: #667eea;
+        }
+        
+        /* ОСОБЕННОСТИ */
+        .features { 
+            padding: 80px 0; 
+            background: #f8f9fa; 
+        }
+        
+        .features h2 { 
+            text-align: center; 
+            font-size: 2.5rem; 
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .features .subtitle-section {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 50px;
+        }
+        
         .features-grid { 
             display: grid; 
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
-            gap: 40px; 
-            margin-top: 40px; 
+            gap: 30px; 
+            margin-top: 50px; 
         }
+        
         .feature { 
             background: white;
             text-align: center; 
-            padding: 40px 30px; 
+            padding: 40px 25px; 
             border-radius: 15px; 
-            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
-            transition: transform 0.3s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
         }
-        .feature:hover { transform: translateY(-5px); }
-        .feature h3 { font-size: 1.5rem; margin-bottom: 15px; color: #667eea; }
         
-        .sizes { padding: 80px 0; }
-        .sizes h2 { text-align: center; font-size: 2.5rem; margin-bottom: 50px; }
+        .feature:hover { 
+            transform: translateY(-8px); 
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .feature h3 { 
+            font-size: 1.4rem; 
+            margin-bottom: 15px; 
+            color: #667eea; 
+        }
+        
+        .feature p {
+            color: #666;
+            line-height: 1.7;
+        }
+        
+        /* РАЗМЕРЫ */
+        .sizes { 
+            padding: 80px 0; 
+            background: white;
+        }
+        
+        .sizes h2 { 
+            text-align: center; 
+            font-size: 2.5rem; 
+            margin-bottom: 50px; 
+            color: #333;
+        }
+        
         .sizes-grid { 
             display: grid; 
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
             gap: 30px; 
             margin-top: 40px; 
         }
+        
         .size-card { 
-            background: white; 
-            padding: 40px 30px; 
+            background: #f8f9fa; 
+            padding: 35px 25px; 
             border-radius: 15px; 
             text-align: center; 
-            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
-            border: 3px solid #f0f0f0;
+            border: 3px solid transparent;
             transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
         }
+        
+        .size-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            transition: left 0.3s;
+        }
+        
+        .size-card:hover::before {
+            left: 0;
+        }
+        
         .size-card:hover { 
             border-color: #667eea; 
             transform: translateY(-5px);
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
         }
-        .size-card h3 { font-size: 1.4rem; margin-bottom: 15px; }
         
-        .about { padding: 80px 0; background: #f8f9fa; }
-        .about h2 { text-align: center; font-size: 2.5rem; margin-bottom: 50px; }
+        .size-card h3 { 
+            font-size: 1.5rem; 
+            margin-bottom: 15px; 
+            color: #333;
+        }
         
-        .contact { 
+        .size-badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+        
+        /* ПРЕИМУЩЕСТВА ПЕРВЫХ */
+        .pioneers { 
             padding: 80px 0; 
-            background: #333; 
-            color: white; 
-            text-align: center; 
-        }
-        .contact h2 { font-size: 2.5rem; margin-bottom: 30px; }
-        .contact p { font-size: 1.2rem; margin: 10px 0; }
-        
-        .telegram-highlight { 
-            background: linear-gradient(45deg, #0088cc, #00a8e6); 
-            color: white; 
-            padding: 60px 0; 
-            text-align: center; 
-        }
-        .telegram-highlight h2 { font-size: 2.5rem; margin-bottom: 30px; }
-        
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 2.5rem; }
-            .hero p { font-size: 1.1rem; }
-            .telegram-btn { 
-                padding: 15px 30px; 
-                font-size: 1.1rem; 
-                margin: 10px 5px; 
-            }
-            .features h2, .sizes h2, .about h2 { font-size: 2rem; }
-            .container { padding: 0 15px; }
-        }
-        
-        .cta-section {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
-            padding: 60px 0;
             text-align: center;
         }
+        
+        .pioneers h2 {
+            font-size: 2.8rem;
+            margin-bottom: 30px;
+        }
+        
+        .pioneers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .pioneer-item {
+            text-align: center;
+            padding: 30px 20px;
+        }
+        
+        .pioneer-year {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #ffd700;
+        }
+        
+        .pioneer-text {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        /* КОНТАКТЫ */
+        .contact { 
+            padding: 80px 0; 
+            background: #2c3e50; 
+            color: white; 
+            text-align: center; 
+        }
+        
+        .contact h2 { 
+            font-size: 2.5rem; 
+            margin-bottom: 40px; 
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .contact-item {
+            text-align: center;
+        }
+        
+        .contact-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #3498db;
+        }
+        
+        .contact-item p { 
+            font-size: 1.1rem; 
+            margin: 8px 0; 
+        }
+        
+        /* ФУТЕР */
+        .footer {
+            background: #1a252f;
+            color: #bbb;
+            text-align: center;
+            padding: 40px 0;
+        }
+        
+        .footer p {
+            margin: 10px 0;
+        }
+        
+        /* АДАПТИВНОСТЬ */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero .subtitle { font-size: 1.2rem; }
+            .hero .description { font-size: 1rem; }
+            .telegram-btn { 
+                padding: 15px 25px; 
+                font-size: 1rem; 
+                margin: 8px; 
+                display: block;
+                max-width: 280px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .features h2, .sizes h2 { font-size: 2rem; }
+            .container { padding: 0 15px; }
+            .language-switcher {
+                position: relative;
+                top: auto;
+                right: auto;
+                margin: 20px auto;
+                display: block;
+                width: fit-content;
+            }
+            .hero { padding: 60px 0 40px; }
+        }
+        
+        /* СКРЫТИЕ ЯЗЫКОВЫХ ВЕРСИЙ */
+        .lang-content { display: none; }
+        .lang-content.active { display: block; }
     </style>
 </head>
 <body>
-    <!-- HERO СЕКЦИЯ -->
-    <section class="hero">
-        <div class="container">
-            <h1>🏗️ Керамогранит в Алматы</h1>
-            <p>20 лет опыта | Честные цены | Заказ через Telegram за 2 минуты</p>
-            <a href="https://t.me/ansar_construction_bot" class="telegram-btn">📱 Заказать через Telegram</a>
-        </div>
-    </section>
+    <!-- ЯЗЫКОВОЙ ПЕРЕКЛЮЧАТЕЛЬ -->
+    <div class="language-switcher">
+        <button class="lang-btn active" onclick="switchLanguage('ru')" id="lang-ru-btn">🇷🇺 RUS</button>
+        <button class="lang-btn" onclick="switchLanguage('kz')" id="lang-kz-btn">🇰🇿 ҚАЗ</button>
+    </div>
 
-    <!-- TELEGRAM ПРЕИМУЩЕСТВА -->
-    <section class="telegram-highlight">
-        <div class="container">
-            <h2>⚡ Почему заказ через Telegram удобно?</h2>
-            <p style="font-size: 1.2rem; margin-bottom: 30px;">Современный способ заказа без звонков и долгих форм</p>
-            <a href="https://t.me/ansar_construction_bot" class="telegram-btn">🚀 Попробовать прямо сейчас</a>
-        </div>
-    </section>
+    <!-- РУССКАЯ ВЕРСИЯ -->
+    <div class="lang-content active" id="content-ru">
+        <!-- HERO СЕКЦИЯ -->
+        <section class="hero">
+            <div class="container">
+                <h1>🏆 Первые продавцы керамогранита в Казахстане</h1>
+                <p class="subtitle">Ansar Construction | 20+ лет создаём красивые интерьеры</p>
+                <p class="description">Мы привезли керамогранит в Казахстан более 20 лет назад и стали основоположниками этого рынка. Теперь заказать можно за 2 минуты через Telegram.</p>
+                <a href="https://t.me/AnsarConstructionOfficial_Bot" class="telegram-btn">📱 Заказать у пионеров</a>
+                <a href="#about" class="telegram-btn secondary">📖 Наша история</a>
+            </div>
+        </section>
 
-    <!-- ПРЕИМУЩЕСТВА -->
-    <section class="features">
-        <div class="container">
-            <h2>🔥 Преимущества Ansar Construction</h2>
-            <div class="features-grid">
-                <div class="feature">
-                    <h3>🚀 Быстро</h3>
-                    <p>Заявка за 2 минуты в любое время суток. Никаких очередей и ожиданий.</p>
+        <!-- ПРЕИМУЩЕСТВА ПЕРВЫХ -->
+        <section class="pioneers" id="about">
+            <div class="container">
+                <h2>🚀 Мы создавали рынок керамогранита</h2>
+                <div class="pioneers-grid">
+                    <div class="pioneer-item">
+                        <div class="pioneer-year">2005</div>
+                        <div class="pioneer-text">Привезли первый керамогранит в Казахстан</div>
+                    </div>
+                    <div class="pioneer-item">
+                        <div class="pioneer-year">2010</div>
+                        <div class="pioneer-text">Развивали рынок, обучали дилеров</div>
+                    </div>
+                    <div class="pioneer-item">
+                        <div class="pioneer-year">2025</div>
+                        <div class="pioneer-text">Лидеры рынка с Telegram заказом</div>
+                    </div>
                 </div>
-                <div class="feature">
-                    <h3>💬 Удобно</h3>
-                    <p>Прямая связь с менеджером в мессенджере. Все вопросы в одном чате.</p>
-                </div>
-                <div class="feature">
-                    <h3>📱 Современно</h3>
-                    <p>Никаких звонков и долгих форм. Просто текст в Telegram.</p>
-                </div>
-                <div class="feature">
-                    <h3>💰 Честные цены</h3>
-                    <p>Прозрачное ценообразование без скрытых доплат и накруток.</p>
-                </div>
-                <div class="feature">
-                    <h3>🏗️ 20 лет опыта</h3>
-                    <p>Знаем все нюансы керамогранита. Поможем с выбором размера и количества.</p>
-                </div>
-                <div class="feature">
-                    <h3>📍 Шоу-рум</h3>
-                    <p>Посмотрите образцы вживую на Райымбека, 237а</p>
+                <div style="margin-top: 50px;">
+                    <a href="https://t.me/AnsarConstructionOfficial_Bot" class="telegram-btn">🏆 Заказать у создателей рынка</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- РАЗМЕРЫ -->
-    <section class="sizes">
-        <div class="container">
-            <h2>📐 Размеры керамогранита в наличии</h2>
-            <div class="sizes-grid">
-                <div class="size-card">
-                    <h3>⭐ 60×60 см</h3>
-                    <p><strong>Классический формат</strong></p>
-                    <p>Подходит для любых помещений. Универсальный размер для квартир и офисов.</p>
-                </div>
-                <div class="size-card">
-                    <h3>🔥 120×60 см</h3>
-                    <p><strong>Современный тренд</strong></p>
-                    <p>Визуально увеличивает пространство. Идеально для больших помещений.</p>
-                </div>
-                <div class="size-card">
-                    <h3>💎 30×60 см</h3>
-                    <p><strong>Компактный размер</strong></p>
-                    <p>Идеально для небольших площадей, ванных комнат и акцентов.</p>
+        <!-- ПРЕИМУЩЕСТВА -->
+        <section class="features">
+            <div class="container">
+                <h2>🔥 Почему выбирают Ansar Construction</h2>
+                <p class="subtitle-section">Опыт и надёжность проверенные временем</p>
+                <div class="features-grid">
+                    <div class="feature">
+                        <span class="feature-icon">🏆</span>
+                        <h3>Первые в Казахстане</h3>
+                        <p>Мы привезли керамогранит в страну 20+ лет назад. Знаем рынок от А до Я.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">💰</span>
+                        <h3>Лучшие цены</h3>
+                        <p>Прямые поставки без посредников. Честные цены от создателей рынка.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🎓</span>
+                        <h3>Экспертная консультация</h3>
+                        <p>Консультации от тех, кто создавал этот рынок. Поможем с выбором размера и количества.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">📱</span>
+                        <h3>Современный сервис</h3>
+                        <p>Заказ через Telegram за 2 минуты. Удобно, быстро, в любое время.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🏗️</span>
+                        <h3>20+ лет опыта</h3>
+                        <p>Участвовали в тысячах проектов. От квартир до торговых центров.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">📍</span>
+                        <h3>Шоу-рум в центре</h3>
+                        <p>Посмотрите образцы вживую. Райымбека, 237а - легко добраться.</p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- CTA СЕКЦИЯ -->
-    <section class="cta-section">
-        <div class="container">
-            <h2>📱 Готовы заказать керамогранит?</h2>
-            <p style="font-size: 1.2rem; margin-bottom: 30px;">Оставьте заявку в Telegram боте за 2 минуты</p>
-            <a href="https://t.me/ansar_construction_bot" class="telegram-btn">📝 Оставить заявку</a>
-        </div>
-    </section>
-
-    <!-- О КОМПАНИИ -->
-    <section class="about">
-        <div class="container">
-            <h2>🏗️ Ansar Construction - 20 лет надёжности</h2>
-            <div class="features-grid">
-                <div class="feature">
-                    <h3>📍 Шоу-рум</h3>
-                    <p><strong>Райымбека пр., 237а</strong><br>Посмотрите образцы вживую перед заказом</p>
+        <!-- РАЗМЕРЫ -->
+        <section class="sizes">
+            <div class="container">
+                <h2>📐 Размеры керамогранита в наличии</h2>
+                <div class="sizes-grid">
+                    <div class="size-card">
+                        <span class="size-badge">ХИТ ПРОДАЖ</span>
+                        <h3>60×60 см</h3>
+                        <p><strong>Классический формат</strong></p>
+                        <p>Универсальный размер для любых помещений. Подходит для квартир, офисов, торговых площадей.</p>
+                    </div>
+                    <div class="size-card">
+                        <span class="size-badge">ТРЕНД 2025</span>
+                        <h3>120×60 см</h3>
+                        <p><strong>Современный тренд</strong></p>
+                        <p>Визуально увеличивает пространство. Идеально для больших помещений и современных интерьеров.</p>
+                    </div>
+                    <div class="size-card">
+                        <span class="size-badge">КОМПАКТ</span>
+                        <h3>30×60 см</h3>
+                        <p><strong>Для небольших площадей</strong></p>
+                        <p>Идеально для ванных комнат, кухонь и создания акцентов в интерьере.</p>
+                    </div>
                 </div>
-                <div class="feature">
-                    <h3>⏰ Режим работы</h3>
-                    <p><strong>10:00 - 17:00</strong><br>Telegram бот работает 24/7</p>
-                </div>
-                <div class="feature">
-                    <h3>💎 Качество</h3>
-                    <p><strong>20 лет на рынке</strong><br>Проверенное временем качество</p>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="https://t.me/AnsarConstructionOfficial_Bot" class="telegram-btn">📝 Оставить заявку</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- КОНТАКТЫ -->
-    <section class="contact">
-        <div class="container">
-            <h2>📞 Контакты</h2>
-            <p><strong>WhatsApp:</strong> +7 701 557 23 01</p>
-            <p><strong>Instagram:</strong> @ansarholding</p>
-            <p><strong>Адрес:</strong> Райымбека пр., 237а | ул. Бокейханова, 49</p>
-            <br>
-            <a href="https://t.me/ansar_construction_bot" class="telegram-btn">💬 Написать в Telegram</a>
-        </div>
-    </section>
-
-    <!-- SEO ТЕКСТ -->
-    <section style="padding: 60px 0; background: #f8f9fa;">
-        <div class="container">
-            <h2 style="text-align: center; margin-bottom: 30px;">Керамогранит в Алматы от Ansar Construction</h2>
-            <div style="max-width: 800px; margin: 0 auto; font-size: 1.1rem; line-height: 1.8;">
-                <p style="margin-bottom: 20px;">Компания Ansar Construction предлагает качественный <strong>керамогранит в Алматы</strong> уже 20 лет. Мы специализируемся на продаже керамогранита размеров 60×60 см, 120×60 см и 30×60 см. Теперь вы можете <strong>купить керамогранит</strong> через удобный Telegram бот всего за 2 минуты.</p>
-                
-                <p style="margin-bottom: 20px;">Преимущества заказа керамогранита через наш Telegram бот: быстрое оформление заявки, консультация по размерам и ценам, прямая связь с менеджером. Наш шоу-рум находится по адресу <strong>Райымбека проспект, 237а</strong>, где вы можете посмотреть образцы керамогранита.</p>
-                
-                <p>Ansar Construction - надёжный поставщик <strong>строительных материалов в Алматы</strong>. Честные цены на керамогранит, качественная консультация и современный сервис через Telegram делают нас лидерами рынка.</p>
+        <!-- КОНТАКТЫ -->
+        <section class="contact">
+            <div class="container">
+                <h2>📞 Свяжитесь с нами</h2>
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <h3>📍 Шоу-рум</h3>
+                        <p>Райымбека пр., 237а</p>
+                        <p>ул. Бокейханова, 49</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>⏰ Режим работы</h3>
+                        <p>10:00 - 17:00</p>
+                        <p>Telegram бот 24/7</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📱 Связь</h3>
+                        <p>WhatsApp: +7 701 557 23 01</p>
+                        <p>Instagram: @ansarholding</p>
+                    </div>
+                </div>
+                <div style="margin-top: 40px;">
+                    <a href="https://t.me/AnsarConstructionOfficial_Bot" class="telegram-btn">💬 Написать в Telegram</a>
+                </div>
             </div>
+        </section>
+    </div>
+
+    <!-- КАЗАХСКАЯ ВЕРСИЯ -->
+    <div class="lang-content" id="content-kz">
+        <!-- HERO СЕКЦИЯ -->
+        <section class="hero">
+            <div class="container">
+                <h1>🏆 Қазақстандағы алғашқы керамогранит сатушылары</h1>
+                <p class="subtitle">Ansar Construction | 20+ жыл әдемі интерьерлер жасаймыз</p>
+                <p class="description">Біз 20 жылдан астам уақыт бұрын Қазақстанға керамогранитті әкелдік және осы нарықтың негізін қаладық. Енді Telegram арқылы 2 минутта тапсырыс беруге болады.</p>
+                <a href="https://t.me/AnsarConstructionOfficial_Bot" class="telegram-btn">📱 Пионерлерден тапсырыс</a>
+                <a href="#about-kz" class="telegram-btn secondary">📖 Біздің тарих</a>
+            </div>
+        </section>
+
+        <!-- ПРЕИМУЩЕСТВА ПЕРВЫХ -->
+        <section class="pioneers" id="about-kz">
+            <div class="container">
+                <h2>🚀 Біз керамогранит нарығын жасадық</h2>
+                <div class="pioneers-grid">
+                    <div class="pioneer-item">
+                        <div class="pioneer-year">2005</div>
+                        <div class="pioneer-text">Қазақстанға алғашқы керамогранитты әкелдік</div>
+                    </div>
+                    <div class="pioneer-item">
+                        <div class="pioneer-year">2010</div>
+                        <div class="pioneer-text">Нарықты дамыттық, дилерлерді үйреттік</div>
+                    </div>
+                    <div class="pioneer-item">
+                        <div class="pioneer-year">2025</div>
+                        <div class="pioneer-text">Telegram тапсырысымен нарық көшбасшысы</div>
+                    </div>
+                </div>
+                <div style="margin-top: 50px;">
+                    <a href="https://t.me/AnsarConstructionOfficial_Bot" class="telegram-btn">🏆 Нарық жасаушылардан тапсырыс</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРЕИМУЩЕСТВА -->
+        <section class="features">
+            <div class="container">
+                <h2>🔥 Неліктен Ansar Construction таңдайды</h2>
+                <p class="subtitle-section">Уақытпен дәлелденген тәжірибе мен сенімділік</p>
+                <div class="features-grid">
+                    <div class="feature">
+                        <span class="feature-icon">🏆</span>
+                        <h3>Қазақстанда бірінші</h3>
+                        <p>Біз 20+ жыл бұрын елге керамогранитты әкелдік. Нарықты А-дан Я-ға дейін білеміз.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">💰</span>
+                        <h3>Ең жақсы бағалар</h3>
+                        <p>Делдалсыз тікелей жеткізілім. Нарық жасаушылардан адал бағалар.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🎓</span>
+                        <h3>Сараптамалық кеңес</h3>
+                        <p>Нарықты жасағандардан кеңес. Өлшем мен санды таңдауға көмектесеміз.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">📱</span>
+                        <h3>Заманауи қызмет</h3>
+                        <p>Telegram арқылы 2 минутта тапсырыс. Ыңғайлы, жылдам, кез келген уақытта.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🏗️</span>
+                        <h3>20+ жыл тәжірибе</h3>
+                        <p>Мыңдаған жобаларға қатыстық. Пәтерлерден сауда орталықтарына дейін.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">📍</span>
+                        <h3>Орталықтағы шоу-рум</h3>
+                        <p>Үлгілерді тікелей көріңіз. Райымбек, 237а - жеткілікті оңай.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- РАЗМЕРЫ -->
+        <section class="sizes">
+            <div class="container">
+                <h2>📐 Бар керамогранит өлшемдері</h2>
+                <div class="sizes-grid">
+                    <div class="size-card">
+                        <span class="size-badge">ЖОҚ САТУ</span>
+                        <h3>60×60 см</h3>
+                        <p><strong>Классикалық формат</strong></p>
+                        <p>Кез келген бөлме үшін әмбебап өлшем. Пәтерлер, кеңселер, сауда алаңдары үшін жарайды.</p>
+                    </div>
+                    <div class="size-card">
+                        <span class="size-badge">2025 ТРЕНД</span>
+                        <h3>120×60 см</h3>
+                        <p><strong>Заманауи тренд</strong></p>
+                        <p>Кеңістікті көзбен үлкейтеді. Үлкен бөлмелер мен заманауи интерьерлер үшін өте жақсы.</p>
+                    </div>
+                    <div class="size-card">
+                        <span class="size-badge">КОМПАКТ</span>
+                        <h3>30×60 см</h3>
+                        <p><strong>Кіші алаңдар үшін</strong></p>
+                        <p>Жуынатын бөлмелер, ас үйлер және интерьерде акценттер жасау үшін өте жақсы.</p>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="https://t.me/AnsarConstructionOfficial_Bot" class="telegram-btn">📝 Өтінім қалдыру</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- КОНТАКТЫ -->
+        <section class="contact">
+            <div class="container">
+                <h2>📞 Бізбен байланысыңыз</h2>
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <h3>📍 Шоу-рум</h3>
+                        <p>Райымбек даңғ., 237а</p>
+                        <p>Бөкейханов көш., 49</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>⏰ Жұмыс режимі</h3>
+                        <p>10:00 - 17:00</p>
+                        <p>Telegram бот 24/7</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📱 Байланыс</h3>
+                        <p>WhatsApp: +7 701 557 23 01</p>
+                        <p>Instagram: @ansarholding</p>
+                    </div>
+                </div>
+                <div style="margin-top: 40px;">
+                    <a href="https://t.me/AnsarConstructionOfficial_Bot" class="telegram-btn">💬 Telegram-да жазу</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ФУТЕР -->
+    <div class="footer">
+        <div class="container">
+            <p id="footer-text">© 2025 Ansar Construction. Первые продавцы керамогранита в Казахстане.</p>
+            <p id="footer-subtext">Все права защищены | Создано с ❤️ для удобства клиентов</p>
         </div>
-    </section>
+    </div>
+
+    <script>
+        function switchLanguage(lang) {
+            // Скрываем все языковые версии
+            document.querySelectorAll('.lang-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Показываем выбранную версию
+            document.getElementById('content-' + lang).classList.add('active');
+            
+            // Обновляем кнопки
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.getElementById('lang-' + lang + '-btn').classList.add('active');
+            
+            // Обновляем мета-данные
+            if (lang === 'kz') {
+                document.getElementById('html-lang').setAttribute('lang', 'kk');
+                document.getElementById('page-title').textContent = 'Керамогранит Алматы | Қазақстанда бірінші | Ansar Construction';
+                document.getElementById('page-description').setAttribute('content', 'Ansar Construction - Қазақстандағы алғашқы керамогранит сатушылары. 20+ жыл тәжірибе. Telegram арқылы 2 минутта тапсырыс.');
+                document.getElementById('footer-text').textContent = '© 2025 Ansar Construction. Қазақстандағы алғашқы керамогранит сатушылары.';
+                document.getElementById('footer-subtext').textContent = 'Барлық құқықтар қорғалған | Клиенттер ыңғайлылығы үшін ❤️ жасалған';
+            } else {
+                document.getElementById('html-lang').setAttribute('lang', 'ru');
+                document.getElementById('page-title').textContent = 'Керамогранит Алматы | Первые в Казахстане | Ansar Construction';
+                document.getElementById('page-description').setAttribute('content', 'Ansar Construction - первые продавцы керамогранита в Казахстане. 20+ лет опыта. Заказ через Telegram за 2 минуты.');
+                document.getElementById('footer-text').textContent = '© 2025 Ansar Construction. Первые продавцы керамогранита в Казахстане.';
+                document.getElementById('footer-subtext').textContent = 'Все права защищены | Создано с ❤️ для удобства клиентов';
+            }
+            
+            // Сохраняем выбор языка
+            localStorage.setItem('preferred-language', lang);
+        }
+        
+        // Загружаем сохранённый язык при открытии страницы
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedLang = localStorage.getItem('preferred-language') || 'ru';
+            switchLanguage(savedLang);
+        });
+        
+        // Плавная прокрутка для якорных ссылок
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
 </body>
 </html>
