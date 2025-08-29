@@ -1,0 +1,106 @@
+import os
+from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
+from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes, CallbackQueryHandler, MessageHandler, filters
+from dotenv import load_dotenv
+
+load_dotenv()
+TOKEN = os.getenv("BOT_TOKEN")
+ADMIN_ID = int(os.getenv("ADMIN_ID"))  # твой Telegram ID
+
+def get_main_text() -> str:
+    return (
+        "👋 Добро пожаловать, Nurbolat!\n\n"
+        "🏢 Мы — магазин «Ансар Констракшн», на рынке керамогранита с 2005 года.\n\n"
+        "Как пользоваться:\n"
+        "Выберите плитку из каталога, рассчитайте нужный объём с ботом и оформите заказ прямо в боте.\n\n"
+        "Что вы получаете:\n"
+        "Керамогранит высокого качества, удобный онлайн‑расчёт и заказ без звонков и лишней переписки.\n\n"
+        "🛠 Готовы подобрать плитку? Начните с каталога!"
+    )
+
+def main_menu(user_id: int) -> InlineKeyboardMarkup:
+    keyboard = [
+        [
+            InlineKeyboardButton("📦 Каталог", callback_data="catalog"),
+            InlineKeyboardButton("🛒 Мои заказы", callback_data="orders"),
+        ],
+        [InlineKeyboardButton("🏢 О нас", callback_data="about")],
+    ]
+    if user_id == ADMIN_ID:
+        keyboard.append([InlineKeyboardButton("⚙️ Админка", callback_data="admin_panel")])
+    return InlineKeyboardMarkup(keyboard)
+
+async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    sent = await update.message.reply_text(get_main_text())
+    await sent.edit_reply_markup(reply_markup=main_menu(update.effective_user.id))
+
+async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    query = update.callback_query
+    await query.answer()
+
+    if query.data == "catalog":
+        keyboard = [[InlineKeyboardButton("⬅ Назад", callback_data="back_to_menu")]]
+        await query.edit_message_text("📦 Каталог (скоро здесь появится список товаров).", reply_markup=InlineKeyboardMarkup(keyboard))
+
+    elif query.data == "orders":
+        keyboard = [[InlineKeyboardButton("⬅ Назад", callback_data="back_to_menu")]]
+        await query.edit_message_text("🛒 Мои заказы (скоро здесь появится история и статус заказов).", reply_markup=InlineKeyboardMarkup(keyboard))
+
+    elif query.data == "about":
+        about_text = (
+            "🏢 Ансар Констракшн\n\n"
+            "С 2005 года обеспечиваем клиентов керамогранитом: работаем с частными заказчиками, "
+            "известными личностями и крупнейшими застройщиками.\n\n"
+            "📍 Головной офис и шоурум: Алматы, Рынок Саудакент, проспект Райымбека, 237а\n"
+            "🚚 Точка отгрузки: Алматы, улица Бокейханова, 49\n"
+            "📞 Телефон: +7 701 557 2301\n\n"
+            "🕒 График работы:\n"
+            "Пн–Пт: 09:00–18:00 (перерыв 13:00–14:00)\n"
+            "Сб: 10:00–15:00\n"
+            "Вс: выходной"
+        )
+        keyboard = [
+            [InlineKeyboardButton("📞 WhatsApp", url="https://wa.me/77015572301")],
+            [InlineKeyboardButton("📸 Instagram", url="https://www.instagram.com/ansarholding/")],
+            [InlineKeyboardButton("🌐 Сайт", url="https://ceramogranit.kz/")],
+            [InlineKeyboardButton("📍 2ГИС", url="https://2gis.kz/almaty/branches/9429948590727288/firm/9429940000792696/76.903657%2C43.264988?m=76.903657%2C43.264988%2F18")],
+            [InlineKeyboardButton("⬅ Назад", callback_data="back_to_menu")],
+        ]
+        await query.edit_message_text(about_text, reply_markup=InlineKeyboardMarkup(keyboard))
+
+    elif query.data == "admin_panel":
+        if query.from_user.id != ADMIN_ID:
+            await query.edit_message_text("⛔ У вас нет доступа к админке.", reply_markup=main_menu(query.from_user.id))
+            return
+        admin_keyboard = [
+            [InlineKeyboardButton("➕ Добавить товар", callback_data="add_product")],
+            [InlineKeyboardButton("🗑 Удалить/редактировать товар", callback_data="edit_product")],
+            [InlineKeyboardButton("🖼 File ID генератор", callback_data="file_id_gen")],
+            [InlineKeyboardButton("⬅ Назад", callback_data="back_to_menu")],
+        ]
+        await query.edit_message_text("⚙️ Админ-панель", reply_markup=InlineKeyboardMarkup(admin_keyboard))
+
+    elif query.data == "file_id_gen":
+        await query.edit_message_text("📤 Отправьте фото или документ, чтобы получить его file_id.")
+        context.user_data["waiting_file"] = True
+
+    elif query.data == "back_to_menu":
+        await query.edit_message_text(get_main_text(), reply_markup=main_menu(query.from_user.id))
+
+async def file_id_listener(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    if context.user_data.get("waiting_file"):
+        file = None
+        if update.message.photo:
+            file = update.message.photo[-1]
+        elif update.message.document:
+            file = update.message.document
+        if file:
+            await update.message.reply_text(f"🆔 file_id:\n`{file.file_id}`", parse_mode="Markdown")
+        context.user_data["waiting_file"] = False
+
+if __name__ == '__main__':
+    app = ApplicationBuilder().token(TOKEN).build()
+    app.add_handler(CommandHandler("start", start))
+    app.add_handler(CallbackQueryHandler(button_handler))
+    app.add_handler(MessageHandler(filters.PHOTO | filters.Document.ALL, file_id_listener))
+    app.run_polling()
